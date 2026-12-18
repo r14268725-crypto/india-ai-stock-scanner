@@ -1,0 +1,1 @@
+# india-ai-stock-scanner
